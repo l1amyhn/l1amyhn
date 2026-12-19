@@ -1,4 +1,12 @@
-## Hi there 👋
+### Greetings of Peace✨
+Hello! My name is *Liam Yohan*. I am a STEM student in Senior High School🏫
+
+I have a huge interest in patterns, details, and organized systems
+
+Currently using FigCraft to work on a mid-fi prototype for my research that seeks to develop an interactive UI prototype of an AI-based research assistance website by providing AI-assisted literature retrieval, citation and source verification, reference management, and guided AI assistance intended to promote the responsible use and verification of artificial intelligence in academic research.
+
+I would love to be involved in creating things that make me learn and capture my curiosity :boom:
+
 
 <!--
 **l1amyhn/l1amyhn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
